@@ -28,6 +28,16 @@ module "onecx-iam-kc-client-operator" {
   team_id                = module.onecx-iam-team.team_id
 }
 
+# ONECX-IAM-KC-USER-OPERATOR
+module "onecx-iam-kc-user-operator" {
+  source = "../../modules/quarkus"
+  repository_name        = "onecx-iam-kc-user-operator"
+  repository_description = "OneCX Identity Access Management Keycloak User Operator"
+  homepage_url           = "https://onecx.github.io/docs/onecx-iam/current/onecx-iam-kc-user-operator"
+  topics                 = ["java", "quarkus", "operator", "iam"]
+  team_id                = module.onecx-iam-team.team_id
+}
+
 # ONECX-IAM-BFF
 module "onecx-iam-bff" {
   source = "../../modules/quarkus"
