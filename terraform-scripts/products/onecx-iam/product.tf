@@ -28,7 +28,7 @@ module "onecx-iam-kc-client-operator" {
   team_id                = module.onecx-iam-team.team_id
 }
 
-# ONECX-IAM-KC-USER-OPERATOR
+# ONECX-IAM-KC-USER-OPERATOR 
 module "onecx-iam-kc-user-operator" {
   source = "../../modules/quarkus"
   repository_name        = "onecx-iam-kc-user-operator"
